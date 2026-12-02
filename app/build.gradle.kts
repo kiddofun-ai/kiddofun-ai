@@ -15,7 +15,7 @@ android {
         versionName = "1.0"
 
         // The address the TV app opens. Change it here when you move from the test site to the live site.
-        buildConfigField("String", "START_URL", "\"https://lawngreen-swan-117481.hostingersite.com/?tv=1\"")
+        buildConfigField("String", "START_URL", "\"https://kiddofun.in/?tv=1\"")
     }
 
     buildFeatures {
